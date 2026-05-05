@@ -1,0 +1,6 @@
+employee_number,first_name,last_name,rfc,curp,job_title,department,pay_cycle,daily_salary,start_date,status,bank_account
+EMP001,Juan,Pérez,PJUA900101ABC,JUAP900101HDFRRN01,Gerente de Ventas,Ventas,semanal,500.00,2024-01-01,active,123456789012345678
+EMP002,María,García,MGAR850202DEF,MAGA850202MDFRRN02,Analista de Recursos Humanos,Recursos Humanos,quincenal,400.00,2024-01-15,active,234567890123456789
+EMP003,Carlos,López,CLOP800303GHI,CALO800303HDFRRN03,Desarrollador de Software,Tecnología,mensual,600.00,2024-02-01,active,345678901234567890
+EMP004,Ana,Martínez,AMAR750404JKL,ANAM750404MDFRRN04,Contadora,Finanzas,semanal,450.00,2024-01-08,active,456789012345678901
+EMP005,Pedro,Sánchez,PSAN700505MNO,PESA700505HDFRRN05,Operador de Producción,Producción,quincenal,350.00,2024-01-20,active,567890123456789012
